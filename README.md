@@ -24,6 +24,19 @@ This is not a hosts file. I recommend you use this blocklist with [Blocky](https
 Missing something? Feel free to submit a pull request.
 
 ## Future
-- Categories
-- uBlock Filters for mixed-content sites
-- Youtube Channel blocklists
+*Categories*
+- twitter-nitter
+- business-news
+- mainstream-news
+- alternative-news
+- local-news
+- factcheckers
+- pollsters
+- advocacy
+- uncategorized
+
+*uBlock Filters for mixed-content sites*
+
+*Youtube Channel blocklists*
+
+*Reddit blocklists*

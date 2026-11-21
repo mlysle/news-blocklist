@@ -1,0 +1,3 @@
+! Wikipedia "In the news" infobox
+en.wikipedia.org###mp-itn
+en.wikipedia.org###mp-itn-h2
